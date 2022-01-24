@@ -130,36 +130,35 @@ END
 
 ### General options
 
-| setting | description | example |
+| Setting | Description | Default |
 | --- | --- | --- |
-| `home` | path to your zettelkasten folder (folder with markdown files) <br /> _Note for Windows users:_ <br /> &nbsp;&nbsp; - don't use Windows <br /> &nbsp;&nbsp; - try WSL2 on Windows and pretend you're on Linux <br /> _If you **must** use Windows:_ <br /> &nbsp;%nbsp - use `/Users/myname/zettelkasten` instead of `~/zettelkasten` <br /> &nbsp;&nbsp; - **NEVER** use `C:\Users\myname` style paths | ~/zettelkasten |
-| **`take_over_my_home`** | if set to `true`, telekasten will take over your home. <br /> Any notes from the configured `home` directory will receive a `set filetype=telekasten`, no matter if opened by telekasten or another way. | true |
-| `dailies` | path where your daily notes go | ~/zettelkasten/daily |
-| `weeklies` | path where your weekly notes go | ~/zettelkasten/weekly |
-| `templates` | path where your note templates go | ~/zettelkasten/templates |
-| `image_subdir` | sub-directory where pasted images should go | img |
-| | set to nil if pasted images shouldn't go into a special subdir | img |
-| `image_link_style` | style of img links inserted when pasting images from clipboard <br /> `markdown` => `![](image_subdir/xxxxx.png)` <br /> `wiki` => `![[image name]]` | markdown |
-| `extension` | filename extension of your note files | .md |
-| `follow_creates_nonexisting` | following a link to a non-existing note will create it | true |
-| `dailies_create_nonexisting` | following a link to a non-existing daily note will create it | true |
-| `weekly_create_nonexisting` | following a link to a non-existing weekly note will create it | true |
-| `template_new_note` | markdown template for new notes <br />set to `nil` if you want none | ~/zettelkasten/templates/new_note.md |
-| `template_new_daily` | markdown template for new daily notes <br />set to `nil` if you want none| ~/zettelkasten/templates/daily.md |
-| `template_new_weekly` | markdown template for new weekly notes <br />set to `nil` if you want none | ~/zettelkasten/templates/weekly.md |
-| `plug_into_calendar` | activate calendar support if true (needs calendar-vim plugin) | true |
-| `calendar_opts` | options for calendar, see below | see below |
-| `close_after_yanking` | close telescope preview after yanking via <kbd>ctrl</kbd><kbd>y</kbd>| false |
-| `insert_after_inserting` | enter insert mode after inserting a link from a telescope picker via <kbd>ctrl</kbd><kbd>i</kbd>| true |
-| `tag_notation` | the tag style you want to use <br /> &nbsp;&nbsp; `#tag` <br /> &nbsp;&nbsp; `:tag:` <br /> &nbsp;&nbsp; `yaml-bare`| `#tag` |
+| `home` | Path to your zettelkasten folder (folder with markdown files) <ul><li>Note for Windows users:<ul><li>don't use Windows</li><li>try WSL2 on Windows and pretend you're on Linux</li></ul></li><li>If you **must** use Windows:<ul><li>use `/Users/myname/zettelkasten` instead of `~/zettelkasten`</li><li>**NEVER** use `C:\Users\myname` style paths</li></ul></li></ul> | ~/zettelkasten |
+| **`take_over_my_home`** | If set to `true`, telekasten will take over your home. <br /> Any notes from the configured `home` directory will receive a `set filetype=telekasten`, no matter if opened by telekasten or another way. | true |
+| `dailies` | Path where your daily notes go | ~/zettelkasten/daily |
+| `weeklies` | Path where your weekly notes go | ~/zettelkasten/weekly |
+| `templates` | Path where your note templates go | ~/zettelkasten/templates |
+| `image_subdir` | Sub-directory where pasted images should go <br /> set to nil if pasted images shouldn't go into a special subdir | img |
+| `image_link_style` | Style of img links inserted when pasting images from clipboard <br /> `markdown` => `![](image_subdir/xxxxx.png)` <br /> `wiki` => `![[image name]]` | markdown |
+| `extension` | Filename extension of your note files | .md |
+| `follow_creates_nonexisting` | Following a link to a non-existing note will create it | true |
+| `dailies_create_nonexisting` | Following a link to a non-existing daily note will create it | true |
+| `weekly_create_nonexisting` | Following a link to a non-existing weekly note will create it | true |
+| `template_new_note` | Markdown template for new notes <br />set to `nil` if you want none | ~/zettelkasten/templates/new_note.md |
+| `template_new_daily` | Markdown template for new daily notes <br />set to `nil` if you want none| ~/zettelkasten/templates/daily.md |
+| `template_new_weekly` | Markdown template for new weekly notes <br />set to `nil` if you want none | ~/zettelkasten/templates/weekly.md |
+| `plug_into_calendar` | Activate calendar support if true (needs calendar-vim plugin) | true |
+| `calendar_opts` | Options for calendar, see below | see below |
+| `close_after_yanking` | Close telescope preview after yanking via <kbd>ctrl</kbd><kbd>y</kbd>| false |
+| `insert_after_inserting` | Enter insert mode after inserting a link from a telescope picker via <kbd>ctrl</kbd><kbd>i</kbd>| true |
+| `tag_notation` | Tag style you want to use <ul><li>`#tag`</li><li>`:tag:`</li><li>`yaml-bare`</li></ul>| `#tag` |
 | `rename_update_links` | update links when a file is renamed | true |
 | | see [2.1 Tag notation](#24-tag-notation)| |
-| `command_palette_theme` | theme (layout) of the command palette <br /> &nbsp;&nbsp; `ivy`: bottom panel overlay <br /> &nbsp;&nbsp; `dropdown`: floating popup window | ivy |
-| `show_tags_theme` | theme (layout) for the tag list <br /> &nbsp;&nbsp; `ivy`: bottom panel overlay <br /> &nbsp;&nbsp; `dropdown`: floating popup window <br /> &nbsp;&nbsp;`get_cursor`: floating popup window at cursor location| ivy |
+| `command_palette_theme` | theme (layout) of the command palette <ul><li>`ivy`: bottom panel overlay</li><li>`dropdown`: floating popup window</li></ul>| ivy |
+| `show_tags_theme` | theme (layout) for the tag list <ul><li>`ivy`: bottom panel overlay </li><li>`dropdown`: floating popup window </li><li>`get_cursor`: floating popup window at cursor location</li></ul>| ivy |
 | `subdirs_in_links` | include subdirs (if applicable) in generated (yanked, inserted) links| true |
 | `auto_set_filetype` | if false (not recommended), the telekasten filetype will not be used and the telekasten syntax not be loaded; markdown files will get the markdown filetype. | default: `true` |
-| `template_handling` | Strategy for telekasten to pick a template when a new note is created via `new_note()` or by `follow_link()` to a non-existing note <ul><li>`smart` (default): if day or week is detected in title, use daily / weekly templates, else the new note template</li><li>- `prefer_new_note`: use the `new_note` template</li><li>- `always_ask`: always ask which template to use (template picker)</li></ul> | smart |
-| `new_note_location` | Path handling for `new_note()`, `new_templated_note()`, `follow_link()` to non-existing note <br /> &nbsp;&nbsp; - `smart` (default): put daily-looking (date as title) into the daily folder, weekly-looking notes into the weekly folder, all other ones into the home folder, except for notes with `sub/folders` in the title. <br /> &nbsp;&nbsp; - `prefer_home`: put all notes in home folder except for `goto_today()` and `goto_thisweek()`, and notes with `sub/folders` in the title <br /> &nbsp;&nbsp; - `same_as_current`: put all new notes in the directory of the currently open note (where the cursor is) if present or else into the home folder, except for notes with `sub/folders/` in the title| smart |
+| `template_handling` | Strategy for telekasten to pick a template when a new note is created via `new_note()` or by `follow_link()` to a non-existing note <ul><li>`smart` (default): if day or week is detected in title, use daily / weekly templates, else the new note template</li><li>`prefer_new_note`: use the `new_note` template</li><li>`always_ask`: always ask which template to use (template picker)</li></ul> | smart |
+| `new_note_location` | Path handling for `new_note()`, `new_templated_note()`, `follow_link()` to non-existing note <ul><li>`smart` (default): put daily-looking (date as title) into the daily folder, weekly-looking notes into the weekly folder, all other ones into the home folder, except for notes with `sub/folders` in the title. </li><li>`prefer_home`: put all notes in home folder except for `goto_today()` and `goto_thisweek()`, and notes with `sub/folders` in the title </li><li>`same_as_current`: put all new notes in the directory of the currently open note (where the cursor is) if present or else into the home folder, except for notes with `sub/folders/` in the title</li></ul>| smart |
   |`rename_update_links` | automatically update links after renaming a note with `rename_note` | true |
 
 ### Options related to the calendar support
@@ -168,9 +167,9 @@ The calendar support has its own options, contained in `calendar_opts`:
 
 | calendar setting | description | example |
 | --- | --- | --- |
-| `weeknm` | calendar week display mode <br /> 1: 'WK01' <br /> 2: 'WK 1' <br /> 3 .. 'KW01' <br /> 4 .. 'KW 1' <br /> 5 .. '1'
+| `weeknm` | calendar week display mode <ul><li> 1: 'WK01' </li><li> 2: 'WK 1' </li><li> 3: 'KW01' </li><li> 4: 'KW 1' </li><li> 5: '1'</li></ul> | 1
 | `calendar_monday` | use monday as start of week if 1 | 1 |
-| `calendar_mark` | where to put marks to mark days with daily notes <br /> 'left' : ugly <br />  'left-fit' : mark to the left of the day <br />  'right' : mark to the right of the day| 'left-fit' |
+| `calendar_mark` | where to put marks to mark days with daily notes <ul><li>'left' : ugly </li><li>'left-fit' : mark to the left of the day</li><li>'right' : mark to the right of the day</li></ul>| 'left-fit' |
 
 ## Custom highlights
 
