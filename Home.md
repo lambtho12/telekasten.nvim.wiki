@@ -36,6 +36,7 @@ within nvim by simply typing `:h Telekasten`.
   - [[Advanced|Mappings#advanced-key-mappings]]
 
 - Hardcoded stuff
+  - [[Journal and image file naming|Hardcoded#File-naming]]
 
 - Misc
   - [[OS subtleties|Misc#os-subtleties]]

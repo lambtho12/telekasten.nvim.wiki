@@ -1,4 +1,10 @@
-# Basic key mappings
+- [[Basic key mappings|#basic-key-mappings]]
+- [[Telescope pickers|Mappings#telescope-pickers-key-mappings]]
+- [[Advanced|Mappings#advanced-key-mappings]]
+
+---
+
+## Basic key mappings
 
 To facilitate the interaction with Telekasten, it is highly encouraged to set up
 some key bindings for the most used functions.
@@ -92,7 +98,7 @@ inoremap <leader># <cmd>:lua require('telekasten').show_tags({i = true})<CR>
 
 </details>
 
-# Telescope pickers key mappings
+## Telescope pickers key mappings
 
 The different Telescope pickers come with some custom mappings
 
@@ -105,7 +111,7 @@ The different Telescope pickers come with some custom mappings
   - the option `close_after_yanking` defines whether the telescope window should be closed when the link has been
     yanked
 
-# Advanced key mappings
+## Advanced key mappings
 
 Most of Telekasten functions accept some arguments to customize the search even
 more. Taking advantage of that allows us to define mappings for very granular

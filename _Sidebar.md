@@ -17,13 +17,15 @@
 - [[Telescope pickers|Telescope-pickers]]
 - [[Using the calendar|Using-the-calendar]]
 
-## [[Mappings]]
+## Mappings
 
 - [[Basic key mappings|Mappings#basic-key-mappings]]
 - [[Telescope pickers|Mappings#telescope-pickers-key-mappings]]
 - [[Advanced|Mappings#advanced-key-mappings]]
 
-## [[Hardcoded stuff]]
+## Hardcoded stuff
+
+- [[Journal and image file naming|Hardcoded#File-naming]]
 
 ## [[Misc]]
 

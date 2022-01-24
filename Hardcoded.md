@@ -1,4 +1,7 @@
-Currently, the following things are hardcoded:
+
+## File naming
+
+Currently, the following file naming formats are hardcoded:
 
 - the file naming format for daily note files: `YYYY-MM-DD.ext` (e.g. `2021-11-21.md`)
 - the file naming format for weekly note files: `YYYY-Www.ext` (e.g. `2021-W46.md`)
