@@ -1,5 +1,3 @@
-## Contents
-
 - [A word of caution for non-Linux
   systems](Configuration#a-word-of-caution-for-non-linux-systems)
 - [Telekasten base configuration](Configuration#Telekasten-base-configuration)
