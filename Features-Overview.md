@@ -57,6 +57,8 @@ at the current cursor position!
 
 ## Screenshots
 
-|![](img/2021-12-03_13-21.png)| Telescope picker for a daily journal entry, with custom highlights|
-|![image](https://user-images.githubusercontent.com/30892199/145457923-d3e3a20b-9a33-42d1-aa21-3de6b2295737.png)|Image preview within Telescope, using the [Telescope-media-files.nvim plugin](Prerequisites#telescope-media-filesnvim-optional)|
-|![](img/tags-linkcounts.png)|Grep picker can show the number of links and backlinks to and from each notes to simplify linking everything together.|
+Screenshots | Example
+------------|-------------
+![](img/2021-12-03_13-21.png)| Telescope picker for a daily journal entry, with custom highlights
+![](https://user-images.githubusercontent.com/30892199/145457923-d3e3a20b-9a33-42d1-aa21-3de6b2295737.png)|Image preview within Telescope, using the [Telescope-media-files.nvim plugin](Prerequisites#telescope-media-filesnvim-optional)
+![](img/tags-linkcounts.png)|Grep picker can show the number of links and backlinks to and from each notes to simplify linking everything together.
