@@ -1,3 +1,16 @@
+- [Neovim Plugins](Prerequisites#neovim-plugins)
+  - [Telescope](Prerequisites#telescope)
+  - [Plenary](Prerequisites#plenary)
+  - [Calendar-vim](Prerequisites#calendar-vim-optional)
+  - [Telescope-media-files.nvim](Prerequisites#telescope-media-filesnvim-optional)
+  - [Other useful plugins](Prerequisites#other-useful-plugins-optional)
+- [Command-line utilities](Prerequisites#command-line-utilities)
+  - [Xclip](Prerequisites#xclip)
+  - [Sed](Prerequisites#sed)
+  - [Ripgrep](Prerequisites#ripgrep)
+
+---
+
 Telekasten is a lua plugin for Neovim. As such, you will need to run at least
 [Neovim (v0.6.0)](https://github.com/neovim/neovim/releases/tag/v0.6.0) or the
 latest neovim nighly commit.
