@@ -17,6 +17,60 @@ before loading Telekasten.
 This plugins is responsible for the search features, the pickers to select the
 correct notes, etc.
 
+<details>
+  <summary>Install with [Vim-plug](https://github.com/junegunn/vim-plug)</summary>
+  ```vim
+  Plug 'nvim-lua/plenary.nvim' "Required for Telescope
+  Plug 'nvim-telescope/telescope.nvim'
+  ```
+</details>
+
+<details>
+  <summary>Install with [Vundle](https://github.com/VundleVim/Vundle.vim)</summary>
+  ```vim
+  Plugin 'nvim-lua/plenary.nvim' "Required for Telescope
+  Plugin 'nvim-telescope/telescope.nvim'
+  ```
+</details>
+
+<details>
+  <summary>Install with [Packer](https://github.com/wbthomason/packer.nvim)</summary>
+  ```lua
+  use {
+    'nvim-telescope/telescope.nvim',
+      requires = { {'nvim-lua/plenary.nvim'} }
+  }
+```
+</details>
+
+### Plenary
+
+[Plenary](https://github.com/nvim-lua/plenary.nvim) is a plugin that acts as a
+library to facilitate the development of other lua plugins. It is heavily used
+in Telekasten and is also necessary for Telescope.
+
+<details>
+  <summary>Install with [Vim-plug](https://github.com/junegunn/vim-plug)</summary>
+  ```vim
+  Plug 'nvim-lua/plenary.nvim'
+  ```
+</details>
+
+<details>
+  <summary>Install with [Vundle](https://github.com/VundleVim/Vundle.vim)</summary>
+  ```vim
+  Plugin 'nvim-lua/plenary.nvim'
+  ```
+</details>
+
+<details>
+  <summary>Install with [Packer](https://github.com/wbthomason/packer.nvim)</summary>
+  ```lua
+  use ('nvim-lua/plenary.nvim')
+  }
+```
+</details>
+
 ### Calendar-vim (optional)
 
 Telekasten can optionally plug into **a bugfixed version of**
@@ -24,6 +78,27 @@ Telekasten can optionally plug into **a bugfixed version of**
 the calendar will open up a telescope search with preview that lets you open the
 daily note (or cancel out). The daily note  will be created if it doesn't exist.
 Days with daily notes get marked in the calendar.
+
+<details>
+  <summary>Install with [Vim-plug](https://github.com/junegunn/vim-plug)</summary>
+  ```vim
+  Plug 'renerocksai/calendar-vim'
+  ```
+</details>
+
+<details>
+  <summary>Install with [Vundle](https://github.com/VundleVim/Vundle.vim)</summary>
+  ```vim
+  Plugin 'renerocksai/calendar-vim'
+  ```
+</details>
+
+<details>
+  <summary>Install with [Packer](https://github.com/wbthomason/packer.nvim)</summary>
+  ```lua
+  use ('renerocksai/calendar-vim')
+  }
+```
 
 ### Telescope-media-files.nvim (optional)
 
@@ -33,16 +108,36 @@ This [Telescope
 extension](https://github.com/nvim-telescope/telescope-media-files.nvim) allows
 you to preview images, pdfs and other binary files in Telescope.
 
-This extension has its own list of prerequisites, of which I recommend (and use) the following:
+Here is a demo from the original authors of
+[telescope-media-files.nvim](https://github.com/nvim-telescope/telescope-media-files.nvim):
+<img src="https://i.imgur.com/wEO04TK.gif" alt="Telescope-media-file Example" width="480"/>
+
+<details>
+  <summary>Install with [Vim-plug](https://github.com/junegunn/vim-plug)</summary>
+  ```vim
+  Plug 'nvim-telescope/telescope-media-files.nvim'
+  ```
+</details>
+
+<details>
+  <summary>Install with [Vundle](https://github.com/VundleVim/Vundle.vim)</summary>
+  ```vim
+  Plugin 'nvim-telescope/telescope-media-files.nvim'
+  ```
+</details>
+
+<details>
+  <summary>Install with [Packer](https://github.com/wbthomason/packer.nvim)</summary>
+  ```lua
+  use ('nvim-telescope/telescope-media-files.nvim')
+  }
+```
+
+This extension has its own list of prerequisites. The following are recommended for optimal results:
 
 - [Überzug](https://github.com/seebye/ueberzug) (required for image support)
 - [ffmpegthumbnailer](https://github.com/dirkvdb/ffmpegthumbnailer) (optional, for video preview support)
 - [pdftoppm](https://linux.die.net/man/1/pdftoppm) (optional, for pdf preview support)
-
-Here is a demo from the original authors of
-[telescope-media-files.nvim](https://github.com/nvim-telescope/telescope-media-files.nvim):
-
-![Demo](https://i.imgur.com/wEO04TK.gif)
 
 ### Other useful plugins (optional)
 
