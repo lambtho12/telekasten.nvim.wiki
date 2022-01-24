@@ -7,10 +7,10 @@
 - [[Installation|Installation]]
 - [[Configuration|Configuration]]
 
-## [[Usage]]
+## Usage
 
 - [[Get Help|Get-help]]
-- [[Commands|Usage#commands]]
+- [[Commands|Commands]]
 - [[Lua functions|Usage#lua-functions]]
 - [[Notations|Usage#notations]]
 - [[Templates|Usage#templates]]
