@@ -19,28 +19,34 @@ correct notes, etc.
 
 <details>
   <summary>Install with [Vim-plug](https://github.com/junegunn/vim-plug)</summary>
+
   ```vim
   Plug 'nvim-lua/plenary.nvim' "Required for Telescope
   Plug 'nvim-telescope/telescope.nvim'
   ```
+
 </details>
 
 <details>
   <summary>Install with [Vundle](https://github.com/VundleVim/Vundle.vim)</summary>
+
   ```vim
   Plugin 'nvim-lua/plenary.nvim' "Required for Telescope
   Plugin 'nvim-telescope/telescope.nvim'
   ```
+
 </details>
 
 <details>
   <summary>Install with [Packer](https://github.com/wbthomason/packer.nvim)</summary>
+
   ```lua
   use {
     'nvim-telescope/telescope.nvim',
       requires = { {'nvim-lua/plenary.nvim'} }
   }
 ```
+
 </details>
 
 ### Plenary
@@ -51,24 +57,30 @@ in Telekasten and is also necessary for Telescope.
 
 <details>
   <summary>Install with [Vim-plug](https://github.com/junegunn/vim-plug)</summary>
+
   ```vim
   Plug 'nvim-lua/plenary.nvim'
   ```
+
 </details>
 
 <details>
   <summary>Install with [Vundle](https://github.com/VundleVim/Vundle.vim)</summary>
+  
   ```vim
   Plugin 'nvim-lua/plenary.nvim'
   ```
+
 </details>
 
 <details>
   <summary>Install with [Packer](https://github.com/wbthomason/packer.nvim)</summary>
+
   ```lua
   use ('nvim-lua/plenary.nvim')
   }
 ```
+
 </details>
 
 ### Calendar-vim (optional)
@@ -81,20 +93,25 @@ Days with daily notes get marked in the calendar.
 
 <details>
   <summary>Install with [Vim-plug](https://github.com/junegunn/vim-plug)</summary>
+
   ```vim
   Plug 'renerocksai/calendar-vim'
   ```
+
 </details>
 
 <details>
   <summary>Install with [Vundle](https://github.com/VundleVim/Vundle.vim)</summary>
+
   ```vim
   Plugin 'renerocksai/calendar-vim'
   ```
+
 </details>
 
 <details>
   <summary>Install with [Packer](https://github.com/wbthomason/packer.nvim)</summary>
+
   ```lua
   use ('renerocksai/calendar-vim')
   }
@@ -114,24 +131,31 @@ Here is a demo from the original authors of
 
 <details>
   <summary>Install with [Vim-plug](https://github.com/junegunn/vim-plug)</summary>
+
   ```vim
   Plug 'nvim-telescope/telescope-media-files.nvim'
   ```
+
 </details>
 
 <details>
   <summary>Install with [Vundle](https://github.com/VundleVim/Vundle.vim)</summary>
+
   ```vim
   Plugin 'nvim-telescope/telescope-media-files.nvim'
   ```
+
 </details>
 
 <details>
   <summary>Install with [Packer](https://github.com/wbthomason/packer.nvim)</summary>
+
   ```lua
   use ('nvim-telescope/telescope-media-files.nvim')
   }
 ```
+
+</details>
 
 This extension has its own list of prerequisites. The following are recommended for optimal results:
 
