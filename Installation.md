@@ -31,8 +31,8 @@ use {
 [Telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) and
 [Plenary.nvim](https://github.com/nvim-lua/plenary.nvim) are included
 in these snippets as they are both mandatory for Telekasten to work. See
-[Prerequisites](Prerequisites.md) for a list of other useful plugins to enhance
+[Prerequisites](Prerequisites) for a list of other useful plugins to enhance
 your Telekasten experience.
 
 Once Telekasten is installed, it is heavily advised to properly
-[configure it](Configuration)!
+**[configure it](Configuration)!**
