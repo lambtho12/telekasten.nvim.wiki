@@ -18,7 +18,7 @@ This plugins is responsible for the search features, the pickers to select the
 correct notes, etc.
 
 <details>
-  <summary>Install with [Vim-plug](https://github.com/junegunn/vim-plug)</summary>
+  <summary>Vim-plug</summary>
 
   ```vim
   Plug 'nvim-lua/plenary.nvim' "Required for Telescope
@@ -28,7 +28,7 @@ correct notes, etc.
 </details>
 
 <details>
-  <summary>Install with [Vundle](https://github.com/VundleVim/Vundle.vim)</summary>
+  <summary>Vundle</summary>
 
   ```vim
   Plugin 'nvim-lua/plenary.nvim' "Required for Telescope
@@ -38,7 +38,7 @@ correct notes, etc.
 </details>
 
 <details>
-  <summary>Install with [Packer](https://github.com/wbthomason/packer.nvim)</summary>
+  <summary>Packer</summary>
 
   ```lua
   use {
@@ -56,7 +56,7 @@ library to facilitate the development of other lua plugins. It is heavily used
 in Telekasten and is also necessary for Telescope.
 
 <details>
-  <summary>Install with [Vim-plug](https://github.com/junegunn/vim-plug)</summary>
+  <summary>Vim-plug</summary>
 
   ```vim
   Plug 'nvim-lua/plenary.nvim'
@@ -65,7 +65,7 @@ in Telekasten and is also necessary for Telescope.
 </details>
 
 <details>
-  <summary>Install with [Vundle](https://github.com/VundleVim/Vundle.vim)</summary>
+  <summary>Vundle</summary>
   
   ```vim
   Plugin 'nvim-lua/plenary.nvim'
@@ -74,7 +74,7 @@ in Telekasten and is also necessary for Telescope.
 </details>
 
 <details>
-  <summary>Install with [Packer](https://github.com/wbthomason/packer.nvim)</summary>
+  <summary>Packer</summary>
 
   ```lua
   use ('nvim-lua/plenary.nvim')
@@ -92,7 +92,7 @@ daily note (or cancel out). The daily note  will be created if it doesn't exist.
 Days with daily notes get marked in the calendar.
 
 <details>
-  <summary>Install with [Vim-plug](https://github.com/junegunn/vim-plug)</summary>
+  <summary>Vim-plug</summary>
 
   ```vim
   Plug 'renerocksai/calendar-vim'
@@ -101,7 +101,7 @@ Days with daily notes get marked in the calendar.
 </details>
 
 <details>
-  <summary>Install with [Vundle](https://github.com/VundleVim/Vundle.vim)</summary>
+  <summary>Vundle</summary>
 
   ```vim
   Plugin 'renerocksai/calendar-vim'
@@ -110,12 +110,14 @@ Days with daily notes get marked in the calendar.
 </details>
 
 <details>
-  <summary>Install with [Packer](https://github.com/wbthomason/packer.nvim)</summary>
+  <summary>Packer</summary>
 
   ```lua
   use ('renerocksai/calendar-vim')
   }
 ```
+
+</details>
 
 ### Telescope-media-files.nvim (optional)
 
@@ -130,7 +132,7 @@ Here is a demo from the original authors of
 <img src="https://i.imgur.com/wEO04TK.gif" alt="Telescope-media-file Example" width="480"/>
 
 <details>
-  <summary>Install with [Vim-plug](https://github.com/junegunn/vim-plug)</summary>
+  <summary>Vim-plug</summary>
 
   ```vim
   Plug 'nvim-telescope/telescope-media-files.nvim'
@@ -139,7 +141,7 @@ Here is a demo from the original authors of
 </details>
 
 <details>
-  <summary>Install with [Vundle](https://github.com/VundleVim/Vundle.vim)</summary>
+  <summary>Vundle</summary>
 
   ```vim
   Plugin 'nvim-telescope/telescope-media-files.nvim'
@@ -148,7 +150,7 @@ Here is a demo from the original authors of
 </details>
 
 <details>
-  <summary>Install with [Packer](https://github.com/wbthomason/packer.nvim)</summary>
+  <summary>Packer</summary>
 
   ```lua
   use ('nvim-telescope/telescope-media-files.nvim')
