@@ -9,7 +9,7 @@
 
 ## [[Usage]]
 
-- [[Get Help|Usage#get-help]]
+- [[Get Help|Get-help]]
 - [[Commands|Usage#commands]]
 - [[Lua functions|Usage#lua-functions]]
 - [[Notations|Usage#notations]]

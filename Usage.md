@@ -1,19 +1,3 @@
-# Get Help
-
-Telekasten.nvim now comes with its own help file. So you can always:
-
-```vim
-:h telekasten.nvim
-```
-
-or
-
-```vim
-:h telekasten.<TAB>   " or whatever your completion key is there
-```
-
-or .. **just use telescope**: `:Telescope help_tags` and search for `telekasten`.
-
 # Commands
 
 You can use the plugin either by executing the `:Telekasten <sub-command>`

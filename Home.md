@@ -22,7 +22,7 @@ within nvim by simply typing `:h Telekasten`.
   - [[Installation|Installation]]
   - [[Configuration|Configuration]]
 - Usage
-  - [[Get Help|Usage#get-help]]
+  - [[Get Help|Get-help]]
   - [[Commands|Usage#commands]]
   - [[Lua functions|Usage#lua-functions]]
   - [[Notations|Usage#notations]]
