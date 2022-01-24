@@ -1,3 +1,5 @@
+[_TOC_]
+
 # Features overview
 
 - Find notes by name, #tag, and daily, weekly notes by date

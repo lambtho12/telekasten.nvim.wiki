@@ -1,4 +1,4 @@
-## Home
+## [[Home]]
 
 ## [[Introduction]]
 
@@ -7,7 +7,7 @@
 - [[Installation|Introduction#installation]]
 - [[Configuration|Introduction#configuration]]
 
-## [Usage]]
+## [[Usage]]
 
 - [[Get Help|Usage#get-help]]
 - [[Commands|Usage#commands]]
@@ -15,7 +15,7 @@
 - [[Notations|Usage#notations]]
 - [[Templates|Usage#templates]]
 - [[Telescope pickers|Usage#telescope-pickers]]
-- [Using the calendar|Usage#using-the-calendar]]
+- [[Using the calendar|Usage#using-the-calendar]]
 
 ## [[Mappings]]
 
