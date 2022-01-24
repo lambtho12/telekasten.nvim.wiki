@@ -2,11 +2,7 @@
 
 ## [[Introduction]]
 
-- [[Introduction.md#Features-overview]]
-- [Test](Introduction.md#Features-overview)
-- [[Introduction#features-overview]]
-- [[Introduction#Features-overview]]
-- [[Introduction.md#features-overview]]
+- [[Introduction#features-overview|Features overview]]
 
 ## Usage
 
