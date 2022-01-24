@@ -147,7 +147,7 @@ END
 | `template_new_daily` | Markdown template for new daily notes <br />_Set to `nil` if you want none_| ~/zettelkasten/templates/daily.md |
 | `template_new_weekly` | Markdown template for new weekly notes <br />_Set to `nil` if you want none_| ~/zettelkasten/templates/weekly.md |
 | `plug_into_calendar` | Activate calendar support if true (needs calendar-vim plugin) | true |
-| `calendar_opts` | Options for calendar, see [[Configuration#options-related-to-the-calendar-support]] | see [below](Configuration#Options-related-to-the-calendar-support) |
+| `calendar_opts` | Options for calendar, see [below](Configuration#options-related-to-the-calendar-support]) | see [below](Configuration#Options-related-to-the-calendar-support) |
 | `close_after_yanking` | Close telescope preview after yanking via <kbd>ctrl</kbd><kbd>y</kbd>| false |
 | `insert_after_inserting` | Enter insert mode after inserting a link from a telescope picker via <kbd>ctrl</kbd><kbd>i</kbd>| true |
 | `tag_notation` | Tag style you want to use <ul><li>`#tag`</li><li>`:tag:`</li><li>`yaml-bare`</li></ul>| `#tag` |
