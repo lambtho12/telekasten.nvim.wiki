@@ -27,7 +27,7 @@
 
 - [[Journal and image file naming|Hardcoded#File-naming]]
 
-## [[Misc]]
+## Misc
 
 - [[OS subtleties|Misc#os-subtleties]]
 - [Backlog](https://github.com/renerocksai/telekasten.nvim/blob/main/BACKLOG.md)
