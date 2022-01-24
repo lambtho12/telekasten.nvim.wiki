@@ -21,7 +21,7 @@
 
 - [[Basic key mappings|Mappings#basic-key-mappings]]
 - [[Telescope pickers|Mappings#telescope-pickers-key-mappings]]
-- [[Advanced|Mappings#advanced-key-mappings]]
+- [[Advanced mappings|Mappings#advanced-key-mappings]]
 
 ## Hardcoded stuff
 
