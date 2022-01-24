@@ -1,11 +1,11 @@
 ## [[Home]]
 
-## [[Introduction]]
+## Introduction
 
-- [[Features overview|Introduction#features-overview]]
-- [[Prerequisites|Introduction#prerequisites]]
-- [[Installation|Introduction#installation]]
-- [[Configuration|Introduction#configuration]]
+- [[Features overview|Features-overview]]
+- [[Prerequisites|Prerequisites]]
+- [[Installation|Installation]]
+- [[Configuration|Configuration]]
 
 ## [[Usage]]
 
