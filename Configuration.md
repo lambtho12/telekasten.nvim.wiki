@@ -1,8 +1,8 @@
 ## A word of caution for non Linux systems
 
 **Windows and macOS** users, please note: While this plugin works on Windows and
-macOS, it was not specifically designed to support Windows well. See [[OS
-subtleties|Misc#os-subtleties]] for details about the potential issues with
+macOS, it was not specifically designed to support Windows well. See [OS
+Subtleties](Misc#os-subtleties) for details about the potential issues with
 Windows and MacOS.
 
 ## Telekasten base configuration
