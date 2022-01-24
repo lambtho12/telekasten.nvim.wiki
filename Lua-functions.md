@@ -10,17 +10,17 @@ Lua functions bring two major benefits to Telekasten. The first one is to
 simplify [key mappings](Mappings). The second one is the ability to precisely
 customize the output by passing tailored arguments to the functions (see
 [Advanced Key Mappings](Mappings#advanced-key-mappings)).
-To use one of the functions above, just run them with the `:lua ...` command.
 
 ## Usage
 
-To use a lua function, simply call it from neovim, as in the examples below:
+To use one of the functions listed below, just run them with the `:lua ...` command, as in the example:
 
 ```vim
 :lua require("telekasten").find_daily_notes()
 ```
 
-Arguments can be passed to the functions as a list like so:
+To further customize the function output, arguments can be passed to the
+functions as a list like so:
 
 ```vim
 :lua require('telekasten').follow_link({follow_tag="#urgent"})

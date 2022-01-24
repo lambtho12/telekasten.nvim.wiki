@@ -99,7 +99,7 @@ in Telekasten and is also necessary for Telescope.
 ### Calendar-vim (optional)
 
 Telekasten can optionally plug into **a bugfixed version of**
-[calendar-vim](https://github.com/renerocksai/calendar-vim): Selecting a day in
+[calendar-vim](https://github.com/renerocksai/calendar-vim). Selecting a day in
 the calendar will open up a telescope search with preview that lets you open the
 daily note (or cancel out). The daily note  will be created if it doesn't exist.
 Days with daily notes get marked in the calendar.
@@ -180,12 +180,13 @@ This extension has its own list of prerequisites. The following are recommended 
 
 ### Other useful plugins (optional)
 
-Other plugins I find useful in my day-to-day zettelkasten work:
+The following plugins are not directly linked with Zettelkasten, but they can
+significantly improve the experience of working with Markdown files or Telescope
+in general.
 
 - [telescope-symbols.nvim](https://github.com/nvim-telescope/telescope-symbols.nvim)
 - [markdown-preview.nvim](https://github.com/iamcco/markdown-preview.nvim)
 - [vim-markdown-toc](https://github.com/mzlogin/vim-markdown-toc)
-- [telescope-media-files](https://github.com/nvim-telescope/telescope-media-files.nvim)
 
 ## Command-line utilities
 

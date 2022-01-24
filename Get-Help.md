@@ -25,17 +25,18 @@ search for `telekasten`.
 
 ## Command palette
 
-Telekasten comes with a handy command palette that you can call if you do not
-remember the name of the operation that you want to perform. Simply use
-`:Telekasten panel` or `:lua require('telekasten').panel()` to bring a pop-up
-that will let you search across all Telekasten functions.
+Telekasten comes with a handy [[command palette|Commands#the-command-palette]]
+that you can call if you do not remember the name of the function you need.
+Simply use `:Telekasten panel` or `:lua require('telekasten').panel()` to bring
+a pop-up that will let you search across all Telekasten functions.
 
 See [[Mappings]] to make this palette even more powerful.
 
 ## Issues
 
-If you encounter some issue with Telekasten, the best way to report it is to fill in an [issue
-report on Github](https://github.com/renerocksai/telekasten.nvim/issues/)
+If you encounter some issue with Telekasten, the best way to report it is to
+fill in an [issue report on
+Github](https://github.com/renerocksai/telekasten.nvim/issues/).
 
 If you want to discuss some idea more in depth, you can also look at [the
 discussions on

@@ -1,4 +1,6 @@
 - [Link notation](Notations#link-notation)
+  - [Heading links](Notations#heading-links)
+  - [Paragraph links](Notations#paragraph-links)
 - [Tag notation](Notations#tag-notation)
 
 ---
@@ -41,13 +43,21 @@ be previewed.
 You can `follow_link()` all of the above, with the exception of media links,
 which you can `preview_img()`.
 
-Note that notes linked to with headings or paragraph IDs **will not be created
-automatically**. Non-existing notes will be ignored, a global search will be
-performed instead.
+### Heading links
 
-For now, you have to create such links yourself. You can edit existing links and
+Notes linked to with headings or paragraph IDs **will not be created
+automatically**. Therefore, non-existing notes will be ignored and a global
+search will be performed instead.
+
+For now, such links should be created manually. You can edit existing links and
 append headings, for example: From `[[The note]]` to `[[The note#Some heading or
 subheading]]`.
+
+Likewise, the `rename_note()` function will only change the filename of the
+note and update this new fileanme in the links. If the headings were changed as
+well, you will need to update them manually in all the links.
+
+### Paragraph links
 
 Regarding linking to paragraphs: The `^blockid` notation is supported by more
 and more tools now. It works like this:

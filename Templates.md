@@ -18,7 +18,7 @@ The following table shows what action creates what kind of non-existing note:
 | Command | Config option | Note created |
 | --- | --- | --- |
 | `goto_today()` | `dailies_create_nonexisting` | today's daily note |
-| [ENTER] on a day in the calendar | `dailies_create_nonexisting` | selected day's daily note |
+| <kbd>Enter</kbd> on a day in the calendar | `dailies_create_nonexisting` | selected day's daily note |
 | `find_daily_notes()` | `dailies_create_nonexisting` | today's daily note |
 | `goto_thisweek()` | `weeklies_create_nonexisting` | this week's weekly note |
 | `find_weekly_notes()` | `weeklies_create_nonexisting` | this week's weekly note |
