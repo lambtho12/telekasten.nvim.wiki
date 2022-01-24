@@ -14,8 +14,8 @@
 - [[Lua functions|Lua-functions]]
 - [[Notations|Notations]]
 - [[Templates|Templates]]
-- [[Telescope pickers|Usage#telescope-pickers]]
-- [[Using the calendar|Usage#using-the-calendar]]
+- [[Telescope pickers|Telescope-pickers]]
+- [[Using the calendar|Using-the-calendar]]
 
 ## [[Mappings]]
 

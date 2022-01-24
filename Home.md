@@ -1,6 +1,6 @@
 <div align="center">
 
-# ![](img/telekasten-logo-gray-270x87.png)
+# ![](img/telekasten-logo-gray-270x87.png).nvim
 
 <!-- [![Lua](https://img.shields.io/badge/Lua-blue.svg?style=for-the-badge&logo=lua)](http://www.lua.org) -->
 <!-- [![Neovim](https://img.shields.io/badge/Neovim%200.6+-green.svg?style=for-the-badge&logo=neovim)](https://neovim.io) -->
@@ -27,8 +27,8 @@ within nvim by simply typing `:h Telekasten`.
   - [[Lua functions|Lua-functions]]
   - [[Notations|Notations]]
   - [[Templates|Templates]]
-  - [[Telescope pickers|Usage#telescope-pickers]]
-  - [[Using the calendar|Usage#using-the-calendar]]
+  - [[Telescope pickers|Telescope-pickers]]
+  - [[Using the calendar|Using-the-calendar]]
 
 - Mappings
   - [[Basic key mappings|Mappings#basic-key-mappings]]

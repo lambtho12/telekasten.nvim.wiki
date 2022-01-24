@@ -1,3 +1,9 @@
+- [On-the-fly note creation](Templates#on-the-fly-note-creation)
+- [Template notes](Templates#template-notes)
+- [Template variables](Templates#template-variables)
+
+---
+
 ## On-the-fly note creation
 
 The functions `goto_today`, `goto_thisweek`, `find_daily_notes`,
