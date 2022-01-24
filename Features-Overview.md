@@ -1,13 +1,9 @@
-<div align="center">
-
-# ![](img/telekasten-logo-gray-270x87.png)
-
-<!-- [![Lua](https://img.shields.io/badge/Lua-blue.svg?style=for-the-badge&logo=lua)](http://www.lua.org) -->
-<!-- [![Neovim](https://img.shields.io/badge/Neovim%200.6+-green.svg?style=for-the-badge&logo=neovim)](https://neovim.io) -->
-[![Lua](https://img.shields.io/badge/Lua-blue.svg?style=plastic&logo=lua)](http://www.lua.org)
-[![Neovim](https://img.shields.io/badge/Neovim%200.6+-green.svg?style=plastic&logo=neovim)](https://neovim.io)
-
-</div>
+- [Most important features](Features-Overview#most-important-features)
+  - [Search-based navigation](Features-Overview#search-based-navigation)
+    - [The preview is a powerful feature](Features-Overview#the-preview-is-a-powerful-feature)
+  - [Calendar support](Features-Overview#calendar-support)
+  - [Image manipulation](Features-Overview#image-manipulation)
+- [Screenshots](Features-Overview#screenshots)
 
 ## Most important features
 
