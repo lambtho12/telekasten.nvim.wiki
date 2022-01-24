@@ -1,4 +1,17 @@
-## A word of caution for non Linux systems
+## Contents
+
+- [A word of caution for non-Linux
+  systems](Configuration#a-word-of-caution-for-non-linux-systems)
+- [Telekasten base configuration](Configuration#Telekasten-base-configuration)
+- [Options description](Configuration#options-description)
+  - [General options](Configuration#general-options)
+  - [Options related to the calendar
+  support](Configuration#options-related-to-the-calendar-support)
+- [Custom highlights](Configuration#custom-highlights)
+
+---
+
+## A word of caution for non-Linux systems
 
 **Windows and macOS** users, please note: While this plugin works on Windows and
 macOS, it was not specifically designed to support Windows well. See [OS
