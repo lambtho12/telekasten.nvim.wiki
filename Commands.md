@@ -1,3 +1,11 @@
+- [Telekasten commands](Commands#telekasten-commands)
+  - [General commands](Commands#general-commands)
+  - [Journal commands](Commands#journal-commands)
+  - [Image commands](Commands#image-commands)
+- [The command palette](Commands#the-command-palette)
+
+---
+
 ## Telekasten commands
 
 You can use the plugin either by executing the `:Telekasten <sub-command>`

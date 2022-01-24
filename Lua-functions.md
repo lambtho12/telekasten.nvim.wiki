@@ -1,3 +1,8 @@
+- [Usage](Lua-functions#usage)
+- [List of lua functions](Lua-functions#list-of-lua-functions)
+
+---
+
 Telekasten defines multiple lua-functions, that are at the basis of the regular
 [Telekasten commands](Commands).
 
@@ -15,9 +20,15 @@ To use a lua function, simply call it from neovim, as in the examples below:
 :lua require("telekasten").find_daily_notes()
 ```
 
+Arguments can be passed to the functions as a list like so:
+
+```vim
+:lua require('telekasten').follow_link({follow_tag="#urgent"})
+```
+
 ## List of lua functions
 
-| Function | Use | Arguments |
+| Function | Use | Optional arguments |
 |----------|-----|-----------|
 |`new_note()` | Prompts for title and creates new note (optionally following a template), then shows it in Telescope | |
 |`new_templated_note()` | prompts for title and then uses telescope for choosing a template. When a template is selected, a new note is created with it and opened. Should the note exist, it is opened immediately| |

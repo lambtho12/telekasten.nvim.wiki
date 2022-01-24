@@ -12,8 +12,8 @@
 - [[Get Help|Get-help]]
 - [[Commands|Commands]]
 - [[Lua functions|Lua-functions]]
-- [[Notations|Usage#notations]]
-- [[Templates|Usage#templates]]
+- [[Notations|Notations]]
+- [[Templates|Templates]]
 - [[Telescope pickers|Usage#telescope-pickers]]
 - [[Using the calendar|Usage#using-the-calendar]]
 
