@@ -117,10 +117,15 @@ for instance:
 nnoremap <leader>zU :lua require('telekasten').follow_link({follow_tag="#urgent"})<CR>
 ```
 
-```lua
--- Find notes with #urgent
-map("n", "<leader>zU", ":lua require('telekasten').follow_link({follow_tag="#urgent"})<CR>")
-```
+<details>
+  <summary>Or alternatively, if you have your configuration in `lua`:</summary>
+
+  ```lua
+  -- Find notes with #urgent
+  map("n", "<leader>zU", ":lua require('telekasten').follow_link({follow_tag="#urgent"})<CR>")
+  ```
+
+</details>
 
 See the [Commands](https://github.com/renerocksai/telekasten.nvim/wiki/commands)
 page for more information regarding the available options for each command.
