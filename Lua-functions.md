@@ -18,7 +18,7 @@ To use a lua function, simply call it from neovim, as in the examples below:
 ## List of lua functions
 
 | Function | Use | Arguments |
-
+|----------|-----|-----------|
 |`new_note()` | Prompts for title and creates new note (optionally following a template), then shows it in Telescope | |
 |`new_templated_note()` | prompts for title and then uses telescope for choosing a template. When a template is selected, a new note is created with it and opened. Should the note exist, it is opened immediately| |
 |`find_notes()` | find notes by file name (title), via Telescope | |
