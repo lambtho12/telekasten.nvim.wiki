@@ -132,11 +132,7 @@ END
 
 | setting | description | example |
 | --- | --- | --- |
-| `home` | path to your zettelkasten folder (folder with markdown files) <br />
-NOTE for Windows users: <br /> - don't use Windows <br /> - try WSL2 on Windows
-and pretend you're on Linux <br />  - if you **must** use Windows, use
-`/Users/myname/zettelkasten` instead of `~/zettelkasten` <br /> - **NEVER** use
-`C:\Users\myname` style paths | ~/zettelkasten |
+| `home` | path to your zettelkasten folder (folder with markdown files) <br /> NOTE for Windows users: <br /> - don't use Windows <br /> - try WSL2 on Windows and pretend you're on Linux <br />  - if you **must** use Windows, use `/Users/myname/zettelkasten` instead of `~/zettelkasten` <br /> - **NEVER** use `C:\Users\myname` style paths | ~/zettelkasten |
 | **`take_over_my_home`** | if set to `true` (default), telekasten will take over your home. Any notes from the configured `home` directory will receive a `set filetype=telekasten`, no matter if opened by telekasten or another way. | true |
 | `dailies` | path where your daily notes go | ~/zettelkasten/daily |
 | `weeklies` | path where your weekly notes go | ~/zettelkasten/weekly |
