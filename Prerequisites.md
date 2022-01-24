@@ -5,9 +5,9 @@
   - [Telescope-media-files.nvim](Prerequisites#telescope-media-filesnvim-optional)
   - [Other useful plugins](Prerequisites#other-useful-plugins-optional)
 - [Command-line utilities](Prerequisites#command-line-utilities)
-  - [Xclip](Prerequisites#xclip)
-  - [Sed](Prerequisites#sed)
-  - [Ripgrep](Prerequisites#ripgrep)
+  - [ripgrep](Prerequisites#ripgrep)
+  - [xclip](Prerequisites#xclip)
+  - [sed](Prerequisites#sed)
 
 ---
 
@@ -79,7 +79,7 @@ in Telekasten and is also necessary for Telescope.
 
 <details>
   <summary>Vundle</summary>
-  
+
   ```vim
   Plugin 'nvim-lua/plenary.nvim'
   ```
@@ -189,31 +189,33 @@ Other plugins I find useful in my day-to-day zettelkasten work:
 
 ## Command-line utilities
 
-### Xclip (optional)
+### [Ripgrep](https://github.com/BurntSushi/ripgrep) (required)
 
-Xclip is a command line utility that interfaces with the clipboard of your
+`Ripgrep` is an utility used to search directories recursively for regular
+expressions. This is what powers Telescope and what Telekasten uses to find your
+files and tags across all your Zettelkasten directory.
+
+**Ripgrep is necessary for all basic functions of Telekasten.**
+
+### [xclip](https://github.com/astrand/xclip) (optional)
+
+`xclip` is a command line utility that interfaces with the clipboard of your
 operating system. It is often installed by default on Linux and MacOS systems.
 
-Telekasten uses xclip for pasting images from the clipboard. Currently, this is
-only implemented for systems that have the `xclip` utility installed.
+Telekasten uses `xclip` for pasting images from the clipboard. Currently, this
+is only implemented for systems that have the `xclip` utility installed.
 
-On Ubuntu/Debian like systems:
+**If `xclip` is not installed, only the image paste from clipboard will not
+work.**
 
-```console
-sudo apt-get install xclip
-```
+### [Sed](https://www.gnu.org/software/sed/manual/sed.html) (optional)
 
-### Sed
-
-Sed is _stream editor_. As such, it can be used to perform basic text
-transformations and any input stream. Telekasten employs it in its `rename_note`
+`sed` is _stream editor_. As such, it can be used to perform basic text
+transformations on any input stream. Telekasten employs it in its `rename_note`
 function in order to update all the links pointing to the renamed file across
 the whole Zettelkasten.
 
-Sed is in general installed by default on all Linux and MacOS systems.
+`sed` is in general installed by default on all Linux and MacOS systems.
 
-### Ripgrep
-
-Ripgrep is an utility used to search directories recursively for regular
-expressions. This is what powers Telescope and what Telekasten uses to find your
-files and tags across all your Zettelkasten directory.
+**Not having `sed` will prevent the `rename_note` function from updating all the
+links after changing a note's name.**
