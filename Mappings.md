@@ -113,10 +113,10 @@ The different Telescope pickers come with some custom mappings
 
 ## Advanced key mappings
 
-Most of Telekasten functions accept some arguments to customize the search even
-more. Taking advantage of that allows us to define mappings for very granular
-searches, such as searching for a specific tag by the press of a single mapping
-for instance:
+Most of Telekasten [[lua functions|Lua-functions]] accept some arguments to
+customize the search even more. Taking advantage of that allows us to define
+mappings for very granular searches, such as searching for a specific tag by the
+press of a single mapping for instance:
 
 ```vim
 " Find notes with #urgent
@@ -133,5 +133,5 @@ nnoremap <leader>zU :lua require('telekasten').follow_link({follow_tag="#urgent"
 
 </details>
 
-See the [Commands](https://github.com/renerocksai/telekasten.nvim/wiki/commands)
-page for more information regarding the available options for each command.
+See the [[lua functions|Lua-functions]] page for more information regarding the
+available options for each function.
