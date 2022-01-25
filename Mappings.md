@@ -62,7 +62,7 @@ inoremap <leader># <cmd>:lua require('telekasten').show_tags({i = true})<CR>
   end
 
   -- On hesitation, bring up the command panel
-  nnoremap <leader>z :lua require('telekasten').panel()<CR>
+  map("n,"<leader>z", ":lua require('telekasten').panel()<CR>")
 
   -- Function mappings
   map("n", "<leader>zf", ":lua require('telekasten').find_notes()<CR>")
